@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Hello",
+    "original": "Welcome",
+    "translated": "Bienvenue"
+  },
+  {
+    "id": "Exit",
+    "original": "Leave",
+    "translated": "Leave"
+  },
+  {
+    "id": "Map",
+    "original": "Street",
+    "translated": "Rue"
+  }
+]
