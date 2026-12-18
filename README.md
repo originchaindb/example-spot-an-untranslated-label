@@ -1,6 +1,6 @@
 # Spot an untranslated label
 
-**Translation services** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3107) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#spot-an-untranslated-label)
+**Translation services** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3107)
 
 **Did a label slip through unchanged?** A translator can miss a short button while working on a long page. Comparing the original with the translation helps choose what to review first.
 
